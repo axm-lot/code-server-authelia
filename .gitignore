@@ -1,0 +1,8 @@
+# Authelia runtime data
+data/
+*.sqlite3
+notification.txt
+authelia.log
+
+# Secrets (ne jamais commiter les vrais secrets)
+# Les fichiers dans le repo contiennent des placeholders <CHANGE_ME_*>

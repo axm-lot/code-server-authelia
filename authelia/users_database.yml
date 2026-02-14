@@ -1,0 +1,11 @@
+---
+# Générer le hash avec :
+# docker run --rm authelia/authelia:latest authelia crypto hash generate argon2 --password 'VotreMotDePasse'
+
+users:
+  charlot:
+    displayname: "Charlot"
+    password: "<ARGON2ID_HASH>"
+    email: contact@charlotaxm.me
+    groups:
+      - admins
