@@ -52,8 +52,8 @@ Internet (HTTPS)
 
 | Type | Nom | Contenu | Proxy |
 |------|-----|---------|-------|
-| A | `code` | `104.248.25.235` | ✅ Proxied |
-| A | `auth` | `104.248.25.235` | ✅ Proxied |
+| A | `code` | `104.xxx.xxx.xxx` | ✅ Proxied |
+| A | `auth` | `104.xxx.xxx.xxx` | ✅ Proxied |
 
 ---
 
